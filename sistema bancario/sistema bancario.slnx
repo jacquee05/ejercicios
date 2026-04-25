@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Calculo,/calculo+persona.csproj" />
+  <Project Path="Persona/Persona.csproj" />
+  <Project Path="Propiedad de escritura/Propiedad de escritura.csproj" />
+  <Project Path="sistema bancario/sistema bancario.csproj" />
+  <Project Path="Temperatura/Temperatura.csproj" />
+</Solution>
